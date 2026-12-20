@@ -1,0 +1,4 @@
+- insert:
+    - id: adsh
+      name: '@local/dsh-adsh'
+      config: {}

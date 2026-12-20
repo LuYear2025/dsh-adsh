@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "ADSH",
+    "description": "Type /adst or /adsr in any app to freeze the screen into a flat region-capture page (a light runs around the screen edge at the same time), then get a web-verified answer from a DSH-configured model in an always-on-top window.",
+    "detail": "docs/DETAIL.md"
+  }
+}

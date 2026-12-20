@@ -1,0 +1,36 @@
+{
+  "name": "@local/dsh-adsh",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ADSH (Ask DeepSeek Harness): ask DSH from any app with a global command, modern region screenshot and topmost floating answer.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "helper/AdshHelper.cs",
+    "helper/AdshHelper.exe",
+    "helper/build.ps1"
+  ],
+  "scripts": {
+    "build-helper": "pwsh -NoProfile -File helper/build.ps1"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation", "@deepseek-ai/dsh-client-ui-settings"]
+    }
+  }
+}

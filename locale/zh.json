@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "ADSH",
+    "description": "在任意应用直接输入 /adst 或 /adsr，屏幕瞬间冻结进入扁平框选截屏界面（屏幕边缘同时跑一圈走马灯），框选后交给 DSH 已配置的模型（默认 DeepSeek V4.1 Flash High）联网核验或解释，回答显示在置顶悬浮窗。",
+    "detail": "docs/DETAIL.md"
+  }
+}
