@@ -2,6 +2,7 @@
   "name": "@local/dsh-adsh",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "description": "ADSH (Ask DeepSeek Harness): ask DSH from any app with a global command, modern region screenshot and topmost floating answer.",
   "type": "module",
   "main": "./index.js",

@@ -17,3 +17,7 @@ ADSH（Ask DeepSeek Harness）——DSH 插件：在任意应用输入 `/adst`�
 
 - Windows 10/11，需要 .NET Framework 4.x（用于自带的 `helper/AdshHelper.exe`）。
 - DSH 需已配置可用的模型 API；联网核验依赖 DSH 的 `web_search` / `web_fetch`。
+
+## 许可证
+
+[MIT](LICENSE)
